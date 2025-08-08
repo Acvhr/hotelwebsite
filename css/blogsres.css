@@ -1,0 +1,35 @@
+html{
+    font-size: 8px;
+    overflow-x: hidden;
+}
+* {
+    box-sizing: border-box;
+}
+body{
+    
+    margin: 0;
+    padding: 0;
+}
+.header {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+.sidebar{
+    justify-items: center;
+    margin-top: 3rem;
+}
+.article{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.blogs{
+    margin: 1rem 1rem;
+}
+.column-2{
+    margin-top: 0;
+    padding: 1rem;
+}
+.column-1{
+    margin-bottom: 0;
+}
